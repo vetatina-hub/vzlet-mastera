@@ -1,1 +1,0 @@
-# vzlet-mastera
